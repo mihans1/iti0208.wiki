@@ -7,28 +7,24 @@ Front-end Lauri
 Back-end  Lauri Mikk Kaidi
 
 ## I iteratsioon - 5. nädal
-
 * UI mockup
 * Peaks saama sisestada andmebaasi infot erinevate objektide kohta
 * Saab vaadata kaardil erinevaid objekte
+### Kasutajalood
+
 
 ## II iteratsioon - 10. nädal
-Konto loomine
-
-Kasutaja saab sisse logida
-
-Kasutajate boonussüsteem
-
-Objektide tüübid
+* Konto loomine
+* Kasutaja saab sisse logida
+* Kasutajate boonussüsteem
+* Objektide tüübid
+### Kasutajalood
 
 ## III iteratsioon - 15. nädal
-Teavitused
-
-Kasutajate edetabelid
-
-Ilus välimus rakendusel
-
-Võimalus objekte eemaldada kui nad pole enam present
-
-Heatmap ohtlikest kohtadest
+* Teavitused
+* Kasutajate edetabelid
+* Ilus välimus rakendusel
+* Võimalus objekte eemaldada kui nad pole enam present
+* Heatmap ohtlikest kohtadest
+### Kasutajalood
 
