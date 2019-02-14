@@ -8,11 +8,9 @@ Back-end  Lauri Mikk Kaidi
 
 ## I iteratsioon - 5. nädal
 
-UI mockup
-
-Peaks saama sisestada andmebaasi infot erinevate objektide kohta
-
-Saab vaadata kaardil erinevaid objekte
+* UI mockup
+* Peaks saama sisestada andmebaasi infot erinevate objektide kohta
+* Saab vaadata kaardil erinevaid objekte
 
 ## II iteratsioon - 10. nädal
 Konto loomine
