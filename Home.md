@@ -2,8 +2,8 @@
 
 Projekti eesmärk on luua jalakäijatele kaardirakendus, mille abil nad näevad, kas nende teekonnal sihtkohta on ees mõni takistus või ohtlik koht (nt libe tee või kõnniteed blokeeriv auto). See süsteem aitab jalakäijatel murevabalt ja ohutult sihtkohta jõuda ning säästab aega, kuna ei pea jooksvalt alternatiivseid teekondasid otsima, vaid saab seda aegsasti teha.
 
-Front-end Lauri 
-Back-end  Lauri Mikk Kaidi
+* Front-end Lauri 
+* Back-end  Lauri Mikk Kaidi
 
 ## I iteratsioon - 5. nädal
 * UI mockup
