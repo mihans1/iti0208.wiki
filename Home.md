@@ -10,8 +10,9 @@ Projekti eesmärk on luua jalakäijatele kaardirakendus, mille abil nad näevad,
 * Peaks saama sisestada andmebaasi infot erinevate objektide kohta
 * Saab vaadata kaardil erinevaid objekte
 ### Kasutajalood
-1. Rakenduse kasutajana soovin sisestada objekti ilma kontot loomata
+1. Rakenduse kasutajana soovin vaadata kaarti
 2. Rakenduse kasutajana soovin vaadata kaardile eelnevalt sisestatud objekte
+3. Rakenduse kasutajana soovin sisestada objekti ilma kontot loomata
 
 ## II iteratsioon - 10. nädal
 * Konto loomine
