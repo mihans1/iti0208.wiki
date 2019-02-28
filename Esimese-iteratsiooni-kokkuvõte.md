@@ -4,7 +4,7 @@
 * Saab vaadata kaardil erinevaid objekte
 
 ### Mis meil pooleli jäi?
-* UI mockup on vigane - navigatsiooniriba eksisteerib, kuid lingid ei tööta. Puudub logo või identifitseerivat märki.
+* UI mockup on vigane - navigatsiooniriba eksisteerib, kuid lingid ei tööta. Puudub logo või muu identifitseeriv märk.
 * Objektidel puudub detailvaade ja pilt.
 
 ### Mis me ära tegime?
