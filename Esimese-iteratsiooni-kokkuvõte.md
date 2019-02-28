@@ -12,4 +12,10 @@
 * Objekte saab kaardil vaadata.
 * Kaart tuvastab loa korral kasutaja asukoha.
 
-
+### Järgmise iteratsiooni plaan
+* Navigeerimise kõik vaated korda
+* Objektide tüübid, detailvaade
+* Objektide sisestamine läbi frontendi
+* Kasutajakonto loomine
+* Sisselogimine
+* Kasutajate boonussüsteem
